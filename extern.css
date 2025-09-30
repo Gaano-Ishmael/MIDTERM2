@@ -1,0 +1,40 @@
+body {
+
+    background-color: palegreen;
+
+    -webkit-text-stroke: 0.7px black;
+
+    font-family: sans-serif; color:white; font-size: x-large;
+
+    font-weight: bolder;
+
+    background-image: url(images/bg.jfif);
+
+    margin: 0;
+    padding: 0;
+
+    
+
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+input[type=submit]{
+    width: 5em;  height: 2em;
+    font-size: x-large;
+    font-style: oblique;
+    font-family: cursive;
+    color: aqua;
+}
+
+
+form {
+
+    background-image: url(images/borderL.png);
+    background-repeat:  no-repeat;
+    background-size:  cover;
+}
